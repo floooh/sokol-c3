@@ -19,6 +19,9 @@ jobs:
     name: Build and run
     steps:
       - uses: actions/checkout@v4
+      - name: install unzip
+        if: runner.os == 'Windows'
+        run: choco install unzip -y --no-progress
       - uses: ManuLinares/setup-c3@v1
       - if: runner.os == 'Linux'
         name: Install Linux Dependencies
