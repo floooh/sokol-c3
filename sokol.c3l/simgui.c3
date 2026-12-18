@@ -47,7 +47,9 @@ struct SimguiDesc
     SgPixelFormat depth_format;
     CInt sample_count;
     ZString ini_filename;
+    float touch_extra_padding;
     bool no_default_font;
+    bool disable_touch_extra_padding;
     bool disable_paste_override;
     bool disable_set_mouse_cursor;
     bool disable_windows_resize_from_edges;
