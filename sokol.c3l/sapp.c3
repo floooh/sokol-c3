@@ -43,6 +43,7 @@ extern fn void set_icon(SappIconDesc* icon_desc) @cname("sapp_set_icon");
 extern fn CInt get_num_dropped_files() @cname("sapp_get_num_dropped_files");
 extern fn ZString get_dropped_file_path(CInt index) @cname("sapp_get_dropped_file_path");
 extern fn void run(SappDesc* desc) @cname("sapp_run");
+extern fn void* get_platform_window() @cname("sapp_get_platform_window");
 extern fn void* egl_get_display() @cname("sapp_egl_get_display");
 extern fn void* egl_get_context() @cname("sapp_egl_get_context");
 extern fn void html5_ask_leave_site(bool ask) @cname("sapp_html5_ask_leave_site");
