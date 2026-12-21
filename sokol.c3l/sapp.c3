@@ -606,6 +606,11 @@ struct SappAndroidDesc
     NativeEventCb native_event_cb;
 }
 
+struct SappX11Desc
+{
+    NativeEventCb native_event_cb;
+}
+
 struct SappDesc
 {
     Cb init_cb;
@@ -643,6 +648,7 @@ struct SappDesc
     SappHtml5Desc html5;
     SappIosDesc ios;
     SappAndroidDesc android;
+    SappX11Desc x11;
 }
 
 constdef SappHtml5FetchError : uint
