@@ -22,18 +22,17 @@ constdef SfetchLogItem : int
 {
     OK = 0,
     MALLOC_FAILED = 1,
-    FILE_PATH_UTF8_DECODING_FAILED = 2,
-    SEND_QUEUE_FULL = 3,
-    REQUEST_CHANNEL_INDEX_TOO_BIG = 4,
-    REQUEST_PATH_IS_NULL = 5,
-    REQUEST_PATH_TOO_LONG = 6,
-    REQUEST_CALLBACK_MISSING = 7,
-    REQUEST_CHUNK_SIZE_GREATER_BUFFER_SIZE = 8,
-    REQUEST_USERDATA_PTR_IS_SET_BUT_USERDATA_SIZE_IS_NULL = 9,
-    REQUEST_USERDATA_PTR_IS_NULL_BUT_USERDATA_SIZE_IS_NOT = 10,
-    REQUEST_USERDATA_SIZE_TOO_BIG = 11,
-    CLAMPING_NUM_CHANNELS_TO_MAX_CHANNELS = 12,
-    REQUEST_POOL_EXHAUSTED = 13,
+    SEND_QUEUE_FULL = 2,
+    REQUEST_CHANNEL_INDEX_TOO_BIG = 3,
+    REQUEST_PATH_IS_NULL = 4,
+    REQUEST_PATH_TOO_LONG = 5,
+    REQUEST_CALLBACK_MISSING = 6,
+    REQUEST_CHUNK_SIZE_GREATER_BUFFER_SIZE = 7,
+    REQUEST_USERDATA_PTR_IS_SET_BUT_USERDATA_SIZE_IS_NULL = 8,
+    REQUEST_USERDATA_PTR_IS_NULL_BUT_USERDATA_SIZE_IS_NOT = 9,
+    REQUEST_USERDATA_SIZE_TOO_BIG = 10,
+    CLAMPING_NUM_CHANNELS_TO_MAX_CHANNELS = 11,
+    REQUEST_POOL_EXHAUSTED = 12,
 }
 
 struct SfetchLogger
@@ -55,11 +54,17 @@ struct SfetchAllocator
     void* user_data;
 }
 
+struct SfetchAndroidDesc
+{
+    void* asset_manager;
+}
+
 struct SfetchDesc
 {
     uint max_requests;
     uint num_channels;
     uint num_lanes;
+    SfetchAndroidDesc android;
     SfetchAllocator allocator;
     SfetchLogger logger;
 }
