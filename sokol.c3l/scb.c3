@@ -16,6 +16,8 @@ extern fn void apply_scissor_rectf(ScbCmdbuf cb, float x, float y, float width, 
 extern fn void apply_pipeline(ScbCmdbuf cb, SgPipeline pip) @cname("scb_apply_pipeline");
 extern fn void apply_bindings(ScbCmdbuf cb, SgBindings* bindings) @cname("scb_apply_bindings");
 extern fn void apply_uniforms(ScbCmdbuf cb, CInt ub_slot, SgRange* data) @cname("scb_apply_uniforms");
+extern fn void apply_stencil_ref(ScbCmdbuf cb, char sref) @cname("scb_apply_stencil_ref");
+extern fn void apply_blend_color(ScbCmdbuf cb, SgColor color) @cname("scb_apply_blend_color");
 extern fn void draw(ScbCmdbuf cb, CInt base_element, CInt num_elements, CInt num_instances) @cname("scb_draw");
 extern fn void draw_ex(ScbCmdbuf cb, CInt base_element, CInt num_elements, CInt num_instances, CInt base_vertex, CInt base_instance) @cname("scb_draw_ex");
 extern fn void draw_indirect(ScbCmdbuf cb, SgBuffer buf, CInt offset) @cname("scb_draw_indirect");
